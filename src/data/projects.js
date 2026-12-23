@@ -67,6 +67,8 @@ export const PROJECTS = [
     featured: true,
     year: '2026',
     industry: 'Event & Rental',
+    screenshot: '/screenshots/eventrent.png',
+    screenshotFit: 'center',
     summary:
       'Aplikasi mobile & backend web untuk atur inventori peralatan event, jadwal kalender, surat jalan, invoice, hingga notifikasi H-1 otomatis.',
     problem:
@@ -135,6 +137,8 @@ export const PROJECTS = [
     featured: true,
     year: '2026',
     industry: 'Operasional & Konstruksi',
+    screenshot: '/screenshots/moey-system.jpg',
+    screenshotFit: 'center',
     summary:
       'Sistem manajemen proyek terintegrasi dengan pencatatan cashflow/vendor, dual-response staff & PM, serta aplikasi absensi GPS + pengenalan wajah.',
     problem:
@@ -169,6 +173,8 @@ export const PROJECTS = [
     featured: true,
     year: '2025',
     industry: 'HR & Korporat',
+    screenshot: '/screenshots/kjavjm-hris.png',
+    screenshotFit: 'top',
     summary:
       'Portal HRD & aplikasi mobile karyawan untuk presensi harian, pengajuan cuti/lembur berjenjang, arsip dokumen, dan evaluasi KPI departemen.',
     problem:
@@ -203,6 +209,8 @@ export const PROJECTS = [
     featured: true,
     year: '2026',
     industry: 'Logistik & Tambang',
+    screenshot: '/screenshots/fleet-checkpoint.jpg',
+    screenshotFit: 'center',
     summary:
       'Aplikasi mobile driver dan backend monitoring untuk pencatatan checkpoint unit truk, biaya rute, pengajuan dana jalan, dan riwayat saldo.',
     problem:
@@ -237,6 +245,8 @@ export const PROJECTS = [
     featured: true,
     year: '2026',
     industry: 'Organisasi & Komunitas',
+    screenshot: '/screenshots/gpib-ecosystem.png',
+    screenshotFit: 'center',
     summary:
       'Platform lengkap berbasis aplikasi mobile, portal web, dan backend Golang untuk jadwal kegiatan, ibadah virtual, direktori komisi, dan katalog lagu.',
     problem:
@@ -271,6 +281,8 @@ export const PROJECTS = [
     featured: false,
     year: '2025',
     industry: 'Lingkungan / Publik',
+    screenshot: '/screenshots/cuan-limbah.jpg',
+    screenshotFit: 'center',
     summary:
       'Aplikasi mobile nasabah bank sampah dengan scan QR setoran, konversi poin ke saldo tunai, lokasi drop-point, dan dashboard admin.',
     problem:
@@ -298,13 +310,15 @@ export const PROJECTS = [
   },
   {
     id: 'nuginterior',
-    title: 'Nuginterior',
+    title: 'Nuginterior (Arsiflow)',
     subtitle: 'Sistem Manajemen Proyek Jasa Interior',
     category: 'mobile-web',
     status: 'live',
     featured: false,
     year: '2026',
     industry: 'Interior & Kontraktor',
+    screenshot: '/screenshots/nuginterior.png',
+    screenshotFit: 'center',
     summary:
       'Platform manajemen proyek interior dengan web frontend React TypeScript, aplikasi mobile Flutter, dan backend modular Golang + PostgreSQL.',
     problem:
@@ -339,6 +353,8 @@ export const PROJECTS = [
     featured: false,
     year: '2026',
     industry: 'Marketing & Otomasi',
+    screenshot: '/screenshots/wa-blast.png',
+    screenshotFit: 'center',
     summary:
       'Aplikasi web berkecepatan tinggi dengan frontend React TypeScript dan backend Rust untuk mengelola kontak, template pesan, dan pengiriman kampanye WA.',
     problem:

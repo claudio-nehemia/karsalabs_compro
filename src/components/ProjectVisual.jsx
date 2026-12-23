@@ -1,13 +1,14 @@
 import React, { useState } from 'react';
 
 export default function ProjectVisual({ project, tall = false }) {
-  const { id, preview, image, title, status } = project;
-  const realScreenshotPath = status === 'live' ? `/screenshots/${id}.png` : null;
+  const { id, preview, image, title, status, screenshot, screenshotFit } = project;
+  const realScreenshotPath = screenshot || (status === 'live' ? `/screenshots/${id}.png` : null);
   const [imgFailed, setImgFailed] = useState(false);
 
   const heightClass = tall ? 'h-56 sm:h-72' : 'h-48 sm:h-56';
+  const objPos = screenshotFit === 'top' ? 'object-top' : 'object-center';
 
-  // 1. If a real screenshot exists in /public/screenshots/<id>.png, display it inside a clean browser frame
+  // 1. If a real screenshot exists, display it inside a clean browser frame
   if (realScreenshotPath && !imgFailed) {
     return (
       <div
@@ -27,7 +28,7 @@ export default function ProjectVisual({ project, tall = false }) {
           src={realScreenshotPath}
           alt={`Screenshot asli ${title}`}
           onError={() => setImgFailed(true)}
-          className="h-[calc(100%-26px)] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+          className={`h-[calc(100%-26px)] w-full object-cover ${objPos} transition-transform duration-500 group-hover:scale-[1.03]`}
           loading="lazy"
         />
       </div>
