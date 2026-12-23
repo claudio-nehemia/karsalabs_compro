@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#141413"/>
+  <!-- Left vertical stem -->
+  <rect x="148" y="128" width="52" height="256" rx="4" fill="#F6F5F1"/>
+  <!-- Upper arm of K -->
+  <polygon points="216,248 318,128 380,128 272,254" fill="#F6F5F1"/>
+  <!-- Lower leg of K -->
+  <polygon points="236,240 288,240 384,384 320,384" fill="#F6F5F1"/>
+  <!-- Studio period accent -->
+  <rect x="352" y="346" width="32" height="38" rx="4" fill="#9FC5B6" opacity="0"/>
+  <circle cx="384" cy="148" r="18" fill="#9FC5B6"/>
+</svg>

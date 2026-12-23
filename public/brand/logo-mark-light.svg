@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F6F5F1"/>
+  <!-- Left vertical stem -->
+  <rect x="148" y="128" width="52" height="256" rx="4" fill="#141413"/>
+  <!-- Upper arm of K -->
+  <polygon points="216,248 318,128 380,128 272,254" fill="#141413"/>
+  <!-- Lower leg of K -->
+  <polygon points="236,240 288,240 384,384 320,384" fill="#141413"/>
+  <!-- Subtle accent dot -->
+  <circle cx="384" cy="148" r="18" fill="#1F4E3D"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 160" width="680" height="160">
+  <rect width="680" height="160" fill="#141413"/>
+  <!-- Mark box -->
+  <rect x="32" y="32" width="96" height="96" rx="16" fill="#1F4E3D"/>
+  <rect x="57" y="53" width="11" height="54" rx="1.5" fill="#F6F5F1"/>
+  <polygon points="71,78 93,53 106,53 83,80" fill="#F6F5F1"/>
+  <polygon points="76,77 87,77 107,107 94,107" fill="#F6F5F1"/>
+  <circle cx="107" cy="57" r="4" fill="#A7C4B8"/>
+  <!-- Wordmark -->
+  <text x="152" y="99" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" fill="#F6F5F1">karsa labs<tspan fill="#9FC5B6">.</tspan></text>
+</svg>

@@ -1,0 +1,20 @@
+CARA PASANG SCREENSHOT ASLI PROYEK KARSA LABS
+==============================================
+
+Taruh file screenshot asli (.png atau .jpg) ke dalam folder ini dengan nama file berikut.
+Website akan OTOMATIS menampilkan screenshot aslinya (tanpa perlu edit kode!):
+
+0. temanpergi.png        -> TemanPergi (Website & Sistem Rental Mobil / Perjalanan)
+1. eventrent.png         -> EventRent (Sistem Sewa Peralatan & Event)
+2. proton-ops.png        -> Proton Ops (Teknisi Lapangan & Kontrak)
+3. moey-system.png       -> MOEY System (Project Management & E-Presensi GPS)
+4. kjavjm-hris.png       -> KJAVJM HRIS (Absensi, Cuti, Lembur & KPI)
+5. fleet-checkpoint.png  -> Fleet Checkpoint (Aplikasi Driver & Armada)
+6. gpib-ecosystem.png    -> Portal Komunitas GPIB
+7. cuan-limbah.png       -> Cuan Limbah (Bank Sampah Digital)
+8. nuginterior.png       -> Nuginterior (Manajemen Proyek Interior)
+9. wa-blast.png          -> WA Campaign Platform
+
+Tips ukuran terbaik:
+- Screenshot Web / Dashboard: rasio landscape 16:10 atau 16:9 (misal 1440x900)
+- Screenshot Aplikasi Mobile: boleh gabungkan 2-3 layar HP berdampingan dalam 1 gambar landscape, atau 1 layar HP langsung.
