@@ -33,6 +33,8 @@ export const PROJECTS = [
     featured: true,
     year: '2026',
     industry: 'Rental Mobil & Travel',
+    screenshot: '/screenshots/temanpergi.png',
+    screenshotFit: 'top',
     summary:
       'Platform rental kendaraan & perjalanan dengan katalog armada real-time, pilihan lepas kunci atau dengan sopir, kalkulator durasi sewa, hingga pemesanan langsung.',
     problem:
@@ -320,6 +322,8 @@ export const PROJECTS = [
     featured: false,
     year: '2026',
     industry: 'Interior & Kontraktor',
+    screenshot: '/screenshots/nuginterior.png',
+    screenshotFit: 'top',
     summary:
       'Platform manajemen proyek interior dengan web frontend React TypeScript, aplikasi mobile Flutter, dan backend modular Golang + PostgreSQL.',
     problem:
@@ -354,6 +358,8 @@ export const PROJECTS = [
     featured: false,
     year: '2026',
     industry: 'Marketing & Otomasi',
+    screenshot: '/screenshots/wa-blast.png',
+    screenshotFit: 'top',
     summary:
       'Aplikasi web berkecepatan tinggi dengan frontend React TypeScript dan backend Rust untuk mengelola kontak, template pesan, dan pengiriman kampanye WA.',
     problem:
