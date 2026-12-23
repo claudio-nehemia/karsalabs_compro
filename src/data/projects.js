@@ -68,7 +68,7 @@ export const PROJECTS = [
     year: '2026',
     industry: 'Event & Rental',
     screenshot: '/screenshots/eventrent.png',
-    screenshotFit: 'center',
+    screenshotFit: 'top',
     summary:
       'Aplikasi mobile & backend web untuk atur inventori peralatan event, jadwal kalender, surat jalan, invoice, hingga notifikasi H-1 otomatis.',
     problem:
@@ -103,6 +103,8 @@ export const PROJECTS = [
     featured: true,
     year: '2026',
     industry: 'Field Service / B2B',
+    screenshot: '/screenshots/proton-ops.png',
+    screenshotFit: 'top',
     summary:
       'Web admin manajemen cabang, kontrak pelanggan, & stok bahan yang terhubung langsung ke aplikasi mobile teknisi lapangan untuk laporan servis & QC.',
     problem:
@@ -246,7 +248,7 @@ export const PROJECTS = [
     year: '2026',
     industry: 'Organisasi & Komunitas',
     screenshot: '/screenshots/gpib-ecosystem.png',
-    screenshotFit: 'center',
+    screenshotFit: 'top',
     summary:
       'Platform lengkap berbasis aplikasi mobile, portal web, dan backend Golang untuk jadwal kegiatan, ibadah virtual, direktori komisi, dan katalog lagu.',
     problem:
@@ -282,7 +284,8 @@ export const PROJECTS = [
     year: '2025',
     industry: 'Lingkungan / Publik',
     screenshot: '/screenshots/cuan-limbah.jpg',
-    screenshotFit: 'center',
+    screenshotType: 'mobile',
+    screenshotFit: 'top',
     summary:
       'Aplikasi mobile nasabah bank sampah dengan scan QR setoran, konversi poin ke saldo tunai, lokasi drop-point, dan dashboard admin.',
     problem:
@@ -317,8 +320,6 @@ export const PROJECTS = [
     featured: false,
     year: '2026',
     industry: 'Interior & Kontraktor',
-    screenshot: '/screenshots/nuginterior.png',
-    screenshotFit: 'center',
     summary:
       'Platform manajemen proyek interior dengan web frontend React TypeScript, aplikasi mobile Flutter, dan backend modular Golang + PostgreSQL.',
     problem:
@@ -353,8 +354,6 @@ export const PROJECTS = [
     featured: false,
     year: '2026',
     industry: 'Marketing & Otomasi',
-    screenshot: '/screenshots/wa-blast.png',
-    screenshotFit: 'center',
     summary:
       'Aplikasi web berkecepatan tinggi dengan frontend React TypeScript dan backend Rust untuk mengelola kontak, template pesan, dan pengiriman kampanye WA.',
     problem:

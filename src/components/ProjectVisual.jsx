@@ -1,14 +1,48 @@
 import React, { useState } from 'react';
 
 export default function ProjectVisual({ project, tall = false }) {
-  const { id, preview, image, title, status, screenshot, screenshotFit } = project;
+  const { id, preview, image, title, status, screenshot, screenshotFit, screenshotType } = project;
   const realScreenshotPath = screenshot || (status === 'live' ? `/screenshots/${id}.png` : null);
   const [imgFailed, setImgFailed] = useState(false);
+  const [detectedPortrait, setDetectedPortrait] = useState(screenshotType === 'mobile');
 
-  const heightClass = tall ? 'h-56 sm:h-72' : 'h-48 sm:h-56';
+  const heightClass = tall ? 'h-64 sm:h-80' : 'h-52 sm:h-60';
   const objPos = screenshotFit === 'top' ? 'object-top' : 'object-center';
 
-  // 1. If a real screenshot exists, display it inside a clean browser frame
+  const handleImgLoad = (e) => {
+    const { naturalWidth, naturalHeight } = e.currentTarget;
+    if (naturalHeight > naturalWidth * 1.15) {
+      setDetectedPortrait(true);
+    }
+  };
+
+  // 1A. Real MOBILE / PORTRAIT screenshot -> Sleek centered smartphone showcase on editorial stage
+  if (realScreenshotPath && !imgFailed && detectedPortrait) {
+    return (
+      <div
+        className={`relative flex ${heightClass} w-full items-center justify-center overflow-hidden rounded-lg border border-[#DCDAD1] bg-gradient-to-b from-[#ECEAE3] to-[#E2DFD6] px-4 py-3`}
+      >
+        <span className="absolute right-3 top-2.5 rounded-full bg-white/85 px-2.5 py-0.5 font-mono text-[9.5px] font-medium uppercase tracking-wider text-[#1F4E3D] backdrop-blur-sm">
+          ● Mobile App
+        </span>
+        {/* Phone Bezel Frame */}
+        <div className="relative flex h-full max-h-[215px] sm:max-h-[245px] aspect-[9/19.2] flex-col overflow-hidden rounded-[22px] border-[4px] border-[#1C1C1A] bg-[#141413] shadow-[0_16px_32px_rgba(20,20,19,0.22)] transition-transform duration-300 group-hover:-translate-y-1">
+          {/* Dynamic island / speaker pill */}
+          <div className="pointer-events-none absolute left-1/2 top-1.5 z-10 h-1.5 w-10 -translate-x-1/2 rounded-full bg-[#1C1C1A]/80" />
+          <img
+            src={realScreenshotPath}
+            alt={`Tampilan aplikasi mobile ${title}`}
+            onError={() => setImgFailed(true)}
+            onLoad={handleImgLoad}
+            className="h-full w-full object-cover object-top"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    );
+  }
+
+  // 1B. Real WEB / LANDSCAPE screenshot -> Clean browser window frame
   if (realScreenshotPath && !imgFailed) {
     return (
       <div
@@ -28,6 +62,7 @@ export default function ProjectVisual({ project, tall = false }) {
           src={realScreenshotPath}
           alt={`Screenshot asli ${title}`}
           onError={() => setImgFailed(true)}
+          onLoad={handleImgLoad}
           className={`h-[calc(100%-26px)] w-full object-cover ${objPos} transition-transform duration-500 group-hover:scale-[1.03]`}
           loading="lazy"
         />
@@ -90,7 +125,7 @@ export default function ProjectVisual({ project, tall = false }) {
     );
   }
 
-  const fallbackHeightClass = tall ? 'min-h-[210px] sm:h-72' : 'min-h-[196px] sm:h-56';
+  const fallbackHeightClass = tall ? 'min-h-[210px] sm:h-72' : 'min-h-[196px] sm:h-60';
 
   // 4. Clean engineered UI fallback preview (fully fluid on mobile 320px+)
   return (
